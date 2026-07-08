@@ -12,7 +12,7 @@ PopX is a responsive, highly polished mobile-focused web application mockup desi
 * **Responsive Chassis:** Centered inside a modern mobile-view wrapper to perfectly mimic a native application screen layout on both desktop and mobile viewports.
 
 ## Live Deployment Links
-** Vercel Development Link:
+** Vercel Development Link: https://pop-x-seven-azure.vercel.app/
 
 ## 🛠️ Technology Stack
 
