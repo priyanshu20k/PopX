@@ -24,6 +24,3 @@ PopX is a responsive, highly polished mobile-focused web application mockup desi
 | **JavaScript (ES6+)** | Lightweight, native JSX execution without compilation overhead |
 
 
-Navigate to the project root directory and install the necessary npm packages:
-```bash
-npm install
